@@ -561,7 +561,7 @@ window.HSK3_DATA = {
       words: ["地图", "请", "桌子上的", "拿过来", "把"],
       punctuation: "。",
       answer: "请把桌子上的地图拿过来",
-      explanation: "“把”字句基本语序：<strong>请 + 把 + 宾语（桌子上的地图）+ 动词 + 补语（拿过来）</strong>。正确句子：<strong>请把桌子上的地图拿过来。</strong>"
+      explanation: "Trật tự câu chữ <strong>「把」</strong>: <code>请 + 把 + Tân ngữ (桌子上的地图) + Động từ + Bổ ngữ xu hướng (拿过来)</code>. Câu đúng: <strong>请把桌子上的地图拿过来。</strong> (Vui lòng mang tấm bản đồ trên bàn qua đây.)"
     },
     {
       id: 30,
@@ -572,7 +572,7 @@ window.HSK3_DATA = {
       words: ["还没", "你的", "洗干净", "脸"],
       punctuation: "。",
       answer: "你的脸还没洗干净",
-      explanation: "主语为“你的脸”，结果补语“洗干净”的否定形式用“还没”。正确句子：<strong>你的脸还没洗干净。</strong>"
+      explanation: "Chủ ngữ là <code>你的脸</code> (mặt của bạn), sau đó đến phó từ phủ định <code>还没</code> + động từ kèm bổ ngữ kết quả <code>洗干净</code> (rửa sạch). Câu đúng: <strong>你的脸还没洗干净。</strong> (Mặt của bạn vẫn chưa rửa sạch.)"
     },
     {
       id: 31,
@@ -583,7 +583,7 @@ window.HSK3_DATA = {
       words: ["教室", "同学们", "走进", "来了", "都"],
       punctuation: "。",
       answer: "同学们都走进教室来了",
-      explanation: "带地点宾语的复合趋向补语，地点“教室”必须放在“来”前面（走进教室来）。正确句子：<strong>同学们都走进教室来了。</strong>"
+      explanation: "Bổ ngữ xu hướng kép có <strong>tân ngữ chỉ địa điểm</strong> (<code>教室</code>): tân ngữ địa điểm <strong>bắt buộc chen vào trước 「来 / 去」</strong> → <code>走进教室来了</code>. Câu đúng: <strong>同学们都走进教室来了。</strong> (Các bạn học đều đã bước vào lớp học rồi.)"
     },
     {
       id: 32,
@@ -594,7 +594,7 @@ window.HSK3_DATA = {
       words: ["提高得", "他的", "越来越快", "汉语水平"],
       punctuation: "。",
       answer: "他的汉语水平提高得越来越快",
-      explanation: "主语“他的汉语水平”后接动词“提高”及状态补语“得越来越快”。正确句子：<strong>他的汉语水平提高得越来越快。</strong>"
+      explanation: "Chủ ngữ <code>他的汉语水平</code> (trình độ tiếng Trung của anh ấy) + động từ có bổ ngữ trạng thái <code>提高得</code> + cụm biến đổi mức độ <code>越来越快</code> (ngày càng nhanh). Câu đúng: <strong>他的汉语水平提高得越来越快。</strong>"
     },
     {
       id: 33,
@@ -649,79 +649,89 @@ window.HSK3_DATA = {
   cheatSheet: {
     grammar: [
       {
-        title: "1. “把”字句",
-        formula: "主语 + [别/没/想/要] + 把 + 宾语 + 动词 + [了 / 补语 / 动词重叠]",
+        title: "1. Câu chữ 「把」 (Xử lý đối tượng)",
+        formula: "Chủ ngữ + [别/没/想/要] + 把 + Tân ngữ + Động từ + [了 / Bổ ngữ / Lặp V]",
         example: "请把桌上的书拿走。 / 你别把空调关了。",
-        trap: "否定词和能愿动词必须放在“把”前面；动词后面必须带其他成分，不能光杆动词结尾。"
+        meaning: "Vui lòng cầm sách trên bàn đi. / Đừng tắt điều hòa.",
+        trap: "Phó từ phủ định (别/没/不) và động từ năng nguyện bắt buộc đứng TRƯỚC 「把」; động từ sau 「把」 không được đứng trơ một mình."
       },
       {
-        title: "2. “被”字句",
-        formula: "受事主语 + [没/别] + 被 +（施事）+ 动词 + [了 / 补语]",
+        title: "2. Câu chữ 「被」 (Câu bị động)",
+        formula: "Đối tượng bị tác động + [没/别] + 被 + (Chủ thể) + Động từ + [了 / Bổ ngữ]",
         example: "我的手机被弟弟拿走了。 / 蛋糕被吃完了。",
-        trap: "否定词“没”放在“被”前面；动词后面同样需要带“了”或补语等其他成分。"
+        meaning: "Điện thoại của tôi bị em trai cầm đi rồi. / Bánh kem bị ăn hết rồi.",
+        trap: "Phủ định 「没」 đứng trước 「被」; động từ sau 「被」 cũng bắt buộc có 「了」 hoặc bổ ngữ đi kèm."
       },
       {
-        title: "3. 结果补语",
-        formula: "动词 + 完 / 好 / 懂 / 见 / 到 / 错 / 清楚 / 干净",
+        title: "3. Bổ ngữ kết quả (Kết quả của hành động)",
+        formula: "Động từ + 完 / 好 / 懂 / 见 / 到 / 错 / 清楚 / 干净",
         example: "作业做完了，可是第一题做错了。",
-        trap: "结果补语的否定形式用“没”（如：没听清楚、没洗干净），不用“不”。"
+        meaning: "Bài tập làm xong rồi, nhưng câu 1 làm sai mất.",
+        trap: "Phủ định của bổ ngữ kết quả luôn dùng 「没」 (没听清楚, 没洗干净), tuyệt đối không dùng 「不」."
       },
       {
-        title: "4. 复合趋向补语 + 地点宾语",
-        formula: "动词 + 进/出/上/下/回/过/起 + [地点宾语] + 来/去",
+        title: "4. Bổ ngữ xu hướng kép + Tân ngữ địa điểm",
+        formula: "Động từ + 进/出/上/下/回/过/起 + [Tân ngữ địa điểm] + 来/去",
         example: "老师走进教室来了。 / 他跑上楼去了。",
-        trap: "地点宾语必须插在“来 / 去”前面，不能说“走进来了教室”。"
+        meaning: "Thầy giáo bước vào lớp học rồi. / Cậu ấy chạy lên lầu rồi.",
+        trap: "Tân ngữ chỉ địa điểm (教室, 房间, 楼上) BẮT BUỘC đặt trước 「来 / 去」 (SAI: 走进来了教室)."
       },
       {
-        title: "5. 可能补语",
-        formula: "肯定：动词 + 得 + 结果/趋向  |  否定：动词 + 不 + 结果/趋向",
+        title: "5. Bổ ngữ khả năng (Có thể / Không thể)",
+        formula: "Khẳng định: V + 得 + Kết quả/Xu hướng  |  Phủ định: V + 不 + Kết quả/Xu hướng",
         example: "黑板上的字太小，我看不清楚。 / 这些菜我吃得完。",
-        trap: "“看不清楚”强调客观条件或能力达不到；“没看清楚”强调那一次的事实结果。"
+        meaning: "Chữ trên bảng nhỏ quá, tôi nhìn không rõ. / Chỗ đồ ăn này tôi ăn hết nổi.",
+        trap: "「看不清楚」 nhấn mạnh điều kiện/khả năng không làm được; 「没看清楚」 kể lại sự việc lúc đó chưa nhìn rõ."
       },
       {
-        title: "6. “越来越”与“越……越……”",
-        formula: "主语 + 越来越 + 形容词/心理动词   |   主语 + 越 A 越 B",
+        title: "6. Biến đổi mức độ 「越来越」 & 「越……越……」",
+        formula: "Chủ ngữ + 越来越 + Tính từ/V tâm lý   |   Chủ ngữ + 越 A 越 B",
         example: "天气越来越冷了。 / 汉语越学越有意思。",
-        trap: "“越来越”前面绝对不能再加“很 / 非常 / 更”等程度副词。"
+        meaning: "Thời tiết ngày càng lạnh. / Tiếng Trung càng học càng thấy thú vị.",
+        trap: "Tuyệt đối KHÔNG thêm phó từ mức độ (很 / 非常 / 更) trước 「越来越」."
       },
       {
-        title: "7. 常用比较句",
-        formula: "A 跟 B (不)一样 (形容词) | A 没有 B (那么) 形容词 | A 比 B 形容词 + 得多/一点儿",
+        title: "7. Các mẫu câu so sánh cốt lõi HSK 3",
+        formula: "A 跟 B (不)一样 (Adj) | A 没有 B (那么) Adj | A 比 B Adj + 得多/一点儿",
         example: "今天没有昨天那么热。 / 他比我高得多。",
-        trap: "“比”字句形容词前不能用“很 / 非常”，可用“更 / 还”，或在后面加“得多 / 多了 / 一点儿”。"
+        meaning: "Hôm nay không nóng bằng hôm qua. / Anh ấy cao hơn tôi nhiều.",
+        trap: "Trong câu chữ 「比」, trước tính từ không dùng 「很 / 非常」, chỉ dùng 「更 / 还」 hoặc thêm 「得多 / 多了 / 一点儿」 phía sau."
       },
       {
-        title: "8. “除了……以外”",
-        formula: "排除：除了 A 以外，……都……  |  补充：除了 A 以外，……还/也……",
+        title: "8. Cấu trúc liên từ 「除了……以外」",
+        formula: "Loại trừ: 除了 A 以外，……都……  |  Bổ sung: 除了 A 以外，……还/也……",
         example: "除了小王以外，大家都去了。 / 除了汉语以外，他还会说英语。",
-        trap: "先看句意是“排除一项”还是“增加一项”，再决定后半句用“都”还是“还 / 也”。"
+        meaning: "Trừ Tiểu Vương ra, mọi người đều đi. / Ngoài tiếng Trung ra, anh ấy còn biết tiếng Anh.",
+        trap: "Phân biệt rõ câu mang nghĩa loại trừ (đi với 都) hay bổ sung thêm (đi với 还 / 也)."
       },
       {
-        title: "9. 动态助词“着 / 了 / 过”",
-        formula: "动词 + 着（状态持续） | 动词 + 了（动作完成） | 动词 + 过（过去经历）",
+        title: "9. Phân biệt trợ từ động thái 「着 / 了 / 过」",
+        formula: "V + 着 (trạng thái duy trì) | V + 了 (hoàn thành) | V + 过 (từng trải nghiệm)",
         example: "门开着呢。 / 我买了一本书。 / 我去过北京。",
-        trap: "“过”的否定保留“过”（没去过）；“了”的否定要去掉“了”（没买）。"
+        meaning: "Cửa đang mở sẵn. / Tôi đã mua một quyển sách. / Tôi từng đi Bắc Kinh.",
+        trap: "Phủ định của 「过」 phải giữ nguyên 「过」 (没去过); phủ định của 「了」 phải bỏ 「了」 (没买)."
       },
       {
-        title: "10. 副词“才”与“就”",
-        formula: "[时间/数量] + 就（早、快、少） / 才（晚、慢、多） + 动词",
-        example: "他七点就来了。（早）  |  他九点才来。（晚）",
-        trap: "用“才”的句子末尾通常不加“了”；用“就”的句子末尾常带“了”。"
+        title: "10. Phân biệt phó từ 「才」 (Muộn) vs 「就」 (Sớm)",
+        formula: "[Thời gian / Số lượng] + 就 (sớm, nhanh, ít) / 才 (muộn, chậm, nhiều) + V",
+        example: "他七点就来了。(Sớm)  |  他九点才来。(Muộn)",
+        meaning: "7 giờ anh ấy đã đến rồi. / 9 giờ anh ấy mới đến.",
+        trap: "Câu dùng 「才」 cuối câu thường KHÔNG thêm 「了」; câu dùng 「就」 thường có 「了」."
       }
     ],
     vocabPairs: [
-      { pair: "刚才 vs 刚刚", diff: "“刚才”是时间名词，可放主语前或后，也能修饰名词（刚才的话）；“刚刚”是副词，只能紧放在动词前面（刚刚说完）。" },
-      { pair: "终于 vs 最后", diff: "“终于”是副词，强调经过努力或等待后终于实现（一直放在动词前）；“最后”是名词，表示顺序或时间的末尾，可放句首。" },
-      { pair: "还是 vs 或者", diff: "“还是”用于选择疑问句或不确定语境（不知道……还是……）；“或者”只用于陈述句，表示任选其一都可以。" },
-      { pair: "了解 vs 知道", diff: "“了解”表示知道得很清楚、深入，常说“对……非常了解”；“知道”只表示知晓某件事，不能说“对……知道”。" },
-      { pair: "关心 vs 担心", diff: "“关心”表示在意、照顾他人（多关心家人）；“担心”表示心里不安、怕出问题（担心他迟到）。" },
-      { pair: "容易 vs 简单", diff: "“容易”强调做起来不难或容易发生（容易忘、容易感冒）；“简单”强调内容或结构不复杂（这道题很简单）。" },
-      { pair: "必须 vs 应该", diff: "“必须”语气强，表示一定要做到（否定常用“不必 / 不用”）；“应该”表示情理上建议这么做（否定用“不应该”）。" },
-      { pair: "认真 vs 仔细", diff: "“认真”强调态度端正、不马虎（学习很认真）；“仔细”强调细心、不漏掉细节（仔细检查）。" },
-      { pair: "经常 vs 总是", diff: "“经常”表示次数多、频率高（经常去公园）；“总是”表示几乎每一次都这样，有时带有抱怨语气（他总是迟到）。" },
-      { pair: "决定 vs 一定", diff: "“决定”是动词或名词，表示拿定主意（决定去北京、做决定）；“一定”是副词，表示肯定、必然（一定会成功）。" },
-      { pair: "环境 vs 情况", diff: "“环境”指周围的空间和条件（学习环境、周围环境很安静）；“情况”指事情的状态和变化（身体情况、工作情况）。" },
-      { pair: "以前 vs 以后", diff: "两者都放在动词或时间后面：<code>吃饭以前要洗手</code>，<code>写完作业以后再看电视</code>。" }
+      { pair: "刚才 vs 刚刚", diff: "「刚才」 là danh từ thời gian (vừa nãy — đứng trước/sau chủ ngữ, làm định ngữ được như 刚才的话). 「刚刚」 là phó từ (vừa mới — chỉ đứng sát ngay trước động từ như 刚刚说完)." },
+      { pair: "终于 vs 最后", diff: "「终于」 là phó từ nhấn mạnh kết quả đạt được sau quá trình chờ đợi/vất vả (luôn đứng trước động từ). 「最后」 là danh từ chỉ thứ tự/thời điểm cuối cùng, có thể đứng đầu câu." },
+      { pair: "还是 vs 或者", diff: "「还是」 dùng trong câu hỏi lựa chọn hoặc vế nghi ngờ (不知道……还是……). 「或者」 chỉ dùng trong câu trần thuật (A hoặc B đều được)." },
+      { pair: "了解 vs 知道", diff: "「了解」 là hiểu rõ, am hiểu sâu (dùng được 对……非常了解). 「知道」 chỉ là biết thông tin bề mặt (không dùng 对……知道)." },
+      { pair: "关心 vs 担心", diff: "「关心」 là quan tâm, chăm sóc tích cực (多关心家人). 「担心」 là lo lắng, bất an sợ chuyện không hay xảy ra (担心他迟到)." },
+      { pair: "容易 vs 简单", diff: "「容易」 nhấn mạnh dễ làm hoặc dễ xảy ra (容易忘, 容易感冒). 「简单」 nhấn mạnh nội dung/cấu trúc đơn giản, không phức tạp (这道题很简单)." },
+      { pair: "必须 vs 应该", diff: "「必须」 mang tính bắt buộc cứng (phủ định dùng 不必 / 不用). 「应该」 mang tính khuyên nhủ, nên làm (phủ định dùng 不应该)." },
+      { pair: "认真 vs 仔细", diff: "「认真」 nhấn mạnh thái độ nghiêm túc, chăm chỉ (学习很认真). 「仔细」 nhấn mạnh sự tỉ mỉ, kỹ lưỡng không bỏ sót chi tiết (仔细检查)." },
+      { pair: "经常 vs 总是", diff: "「经常」 là thường xuyên, tần suất cao nhưng vẫn có ngoại lệ (经常去公园). 「总是」 là luôn luôn, lần nào cũng vậy (thường mang ý phàn nàn nhẹ: 他总是迟到)." },
+      { pair: "决定 vs 一定", diff: "「决定」 là động từ/danh từ (quyết định làm gì: 决定去北京, 做决定). 「一定」 là phó từ (nhất định, chắc chắn: 一定会成功)." },
+      { pair: "环境 vs 情况", diff: "「环境」 chỉ môi trường, không gian xung quanh (学习环境, 周围环境很安静). 「情况」 chỉ tình hình, trạng thái sự việc (身体情况, 工作情况)." },
+      { pair: "以前 vs 以后", diff: "Cả hai đều đặt SAU động từ hoặc mốc thời gian: <code>吃饭以前要洗手</code> (Trước khi ăn cơm phải rửa tay), <code>写完作业以后再看电视</code> (Làm xong bài tập rồi mới xem TV)." }
     ]
   }
 };

@@ -23,7 +23,7 @@
   --radius-sm: 8px;
   --radius-md: 14px;
   --radius-lg: 18px;
-  --font-ui: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-ui: "Be Vietnam Pro", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
   --font-zh: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
   --font-scale: 1;
   --sticky-top: 112px;
@@ -1057,10 +1057,16 @@ body {
 }
 
 .cheat-example {
-  font-family: var(--font-zh);
+  font-family: var(--font-zh), var(--font-ui);
   font-size: 0.94rem;
-  margin-bottom: 8px;
+  margin-bottom: 3px;
   line-height: 1.65;
+}
+
+.cheat-meaning {
+  font-size: 0.84rem;
+  color: var(--ink-muted);
+  margin-bottom: 8px;
 }
 
 .cheat-trap {

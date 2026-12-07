@@ -721,8 +721,9 @@
           <div class="cheat-card">
             <h3>${item.title}</h3>
             <div class="cheat-formula">${item.formula}</div>
-            <div class="cheat-example"><strong>例句：</strong>${item.example}</div>
-            <div class="cheat-trap"><strong>易错提示：</strong>${item.trap}</div>
+            <div class="cheat-example"><strong>Ví dụ:</strong> ${item.example}</div>
+            ${item.meaning ? `<div class="cheat-meaning">${item.meaning}</div>` : ""}
+            <div class="cheat-trap"><strong>Lưu ý bẫy:</strong> ${item.trap}</div>
           </div>
         `
           )
