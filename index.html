@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HSK 3 综合复习（2.0版）</title>
+  <meta name="description" content="HSK 3（2.0版）分模块综合复习页面，包含听力四部分、重点词汇、核心语法与复习总结。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Sticky Topbar + Module Tabs -->
+  <header class="topbar" id="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-seal">HSK 3</span>
+        <div class="brand-text">
+          <div class="brand-title">HSK 3 综合复习 · 2.0版</div>
+          <div class="brand-sub">分模块边做边讲 · 36道核心题</div>
+        </div>
+      </div>
+
+      <div class="topbar-controls">
+        <span class="progress-badge" id="progressBadge">已选：<strong>0</strong> / 36</span>
+
+        <button type="button" class="teacher-toggle-btn" id="btnTeacherMode" aria-pressed="false">
+          查看本部分答案
+        </button>
+
+        <div class="font-controls" aria-label="调整字号">
+          <button type="button" class="icon-btn" id="btnFontDown" title="缩小字号">A-</button>
+          <button type="button" class="icon-btn" id="btnFontUp" title="放大字号">A+</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modular Part Tabs -->
+    <nav class="module-tabs-bar" aria-label="选择复习部分">
+      <div class="module-tabs-inner" id="moduleTabs" role="tablist"></div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <!-- Active Module Content Container -->
+    <div id="moduleStage"></div>
+
+    <!-- Pocket Cheat Sheet Panel -->
+    <section class="cheatsheet-section hidden" id="cheatsheetView">
+      <div class="section-header">
+        <span class="section-badge badge-jade">课后复习速查</span>
+        <h2>HSK 3 核心语法与易混词汇总结（2.0版）</h2>
+        <p>精选 HSK 3 最常考的 10 条核心语法公式与 12 组易混词汇，方便课后随时复习。</p>
+      </div>
+
+      <div class="cheat-tabs" role="tablist">
+        <button type="button" class="cheat-tab active" data-tab="grammar" role="tab" aria-selected="true">
+          核心语法公式（10条）
+        </button>
+        <button type="button" class="cheat-tab" data-tab="vocab" role="tab" aria-selected="false">
+          易混词汇对比（12组）
+        </button>
+      </div>
+
+      <div class="cheat-panel" id="cheatGrammarPanel"></div>
+      <div class="cheat-panel hidden" id="cheatVocabPanel"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>HSK 3（2.0版）综合复习资料 · 点击上方标签切换不同部分 · 刷新页面即可重新开始练习。</p>
+  </footer>
+
+  <!-- Image Lightbox Modal -->
+  <div class="lightbox hidden" id="lightbox" role="dialog" aria-modal="true" aria-label="放大查看图片">
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="关闭图片">✕</button>
+    <div class="lightbox-content">
+      <img id="lightboxImg" src="" alt="" />
+      <div class="lightbox-caption" id="lightboxCaption"></div>
+    </div>
+  </div>
+
+  <script src="./data/quiz-data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
